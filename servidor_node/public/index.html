@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ANCRUSA - Concesionario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>🚗 ANCRUSA - Venta de Motos y Carros</h1>
+
+    <div class="botones">
+        <button onclick="mostrarProductos()">Ver Productos</button>
+        <button onclick="mostrarClientes()">Ver Clientes</button>
+    </div>
+
+    <div class="busqueda">
+        <h2>🔍 Buscar Producto por ID</h2>
+        <input type="number" id="idProducto" placeholder="Ingrese ID">
+        <button onclick="buscarProducto()">Buscar</button>
+    </div>
+
+    <!-- Secciones separadas -->
+    <div id="seccionProductos" class="seccion">
+        <h2>📦 Productos</h2>
+        <div id="productos"></div>
+    </div>
+
+    <div id="seccionClientes" class="seccion">
+        <h2>👥 Clientes</h2>
+        <div id="clientes"></div>
+    </div>
+
+    <div id="seccionBusqueda" class="seccion">
+        <h2>📌 Resultado de búsqueda</h2>
+        <div id="resultado"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
